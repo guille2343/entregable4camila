@@ -1,0 +1,105 @@
+DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Perfil</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>mileidys camila gutierrez lopez</h1>
+    <img
+      src="imagen.png"
+      alt="Foto de Perfil"
+      style="width: 200px; margin: 0 auto; display: block"
+    />
+    <hr />
+    <h2>PERFIL PROFESIONAL</h2>
+    <p>
+      soy una persona honesta responsable y con muchas ganas de hacer lo que
+      gusta soy profesional en belleza para que todas las personas darle cambios
+      expectaculares para que se sienta en casa
+    </p>
+
+    <hr />
+    <h2>HABILIDADES</h2>
+    <ul>
+      <li>maquillaje profesional</li>
+      <li>cejas semi permantente</li>
+      <li>pestañas pelo a pelo</li>
+      <li>laminados de cejas</li>
+      <li>pestañas por punto</li>
+    </ul>
+    <h2>Mis HOBBIES</h2>
+    <ul>
+      <li>leer</li>
+      <li>escuchar musica</li>
+      <li>hacer ejercicio</li>
+      <li>alimentarme bieb</li>
+    </ul>
+    <hr />
+    <h2>ESTUDIOS</h2>
+    <table>
+      <tr>
+        <th>2021</th>
+        <th>maquillaje profesional</th>
+      </tr>
+      <tr>
+        <td>Valledupar</td>
+        <td>academia toscana sandra</td>
+      </tr>
+      <tr>
+        <th>2025</th>
+        <th>especialista en tranformar cejas y pestañas</th>
+      </tr>
+      <tr>
+        <td>valledupar</td>
+        <td>academia eleganza</td>
+      </tr>
+      <table>
+        <tr>
+          <th>idioma</th>
+          <th>nativo</th>
+          <th>no aplica</th>
+        </tr>
+        <tr>
+          <td>Español</td>
+          <td>nativo</td>
+          <td>no aplica</td>
+        </tr>
+        <tr>
+          <td>inf</td>
+          <td></td>
+          <td></td>
+        </tr>
+      </table>
+    </table>
+    <section class="contacto-form">
+      <h2>FORMULARIO DE REGISTRO</h2>
+      <form>
+        <label>Fecha de Solicitud</label>
+        <input type="date" name="Fecha  de Solicitud" required />
+        <label>Nombre</label>
+        <input type="text" name="Nombre" id="nombre" required />
+        <label>Correo Electrónico</label>
+        <input type="email" name="email" id="email" required />
+        <label>Celular</label>
+        <input type="tel" nombre="Celular" id="celular" required />
+        <label>Mensaje</label>
+        <textarea id="descripcion"></textarea>
+
+        <label>País</label>
+        <select required>
+          <option value="se">Seleccionar</option>
+          <option value="es">España</option>
+          <option value="co">Colombia</option>
+          <option value="mx">México</option>
+          <option value="ar">Argentina</option>
+        </select>
+        <input type="submit" value="Enviar" required />
+      </form>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
